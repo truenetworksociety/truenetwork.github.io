@@ -778,6 +778,21 @@
       gap:12px;
     }
 
+    .dementia-program-photos{
+      display:grid;
+      grid-template-columns:repeat(2, minmax(0, 1fr));
+      gap:10px;
+      float:right;
+      width:min(48%, 410px);
+      margin:0 0 10px 15px;
+    }
+
+    .dementia-program-photos img{
+      width:100%;
+      height:auto;
+      border-radius:8px;
+    }
+
     .program-dot{
       width:12px;
       height:12px;
@@ -1232,6 +1247,12 @@
     @media (max-width: 620px){
       .container{
         width:min(var(--max), calc(100% - 28px));
+      }
+
+      .dementia-program-photos{
+        float:none;
+        width:min(100%, 410px);
+        margin-left:0;
       }
 
       .profile-image-row{
