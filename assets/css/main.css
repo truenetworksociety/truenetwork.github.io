@@ -778,16 +778,16 @@
       gap:12px;
     }
 
-    .dementia-program-photos{
+    .program-card-photos{
       display:grid;
       grid-template-columns:repeat(2, minmax(0, 1fr));
       gap:10px;
       float:right;
-      width:min(48%, 410px);
+      width:min(100%, 410px);
       margin:0 0 10px 15px;
     }
 
-    .dementia-program-photos img{
+    .program-card-photos img{
       width:100%;
       height:auto;
       border-radius:8px;
@@ -1244,15 +1244,16 @@
       .node-d{top:196px; right:14px;}
     }
 
+    @media (max-width: 760px){
+      .program-card-photos{
+        float:none;
+        margin-left:0;
+      }
+    }
+
     @media (max-width: 620px){
       .container{
         width:min(var(--max), calc(100% - 28px));
-      }
-
-      .dementia-program-photos{
-        float:none;
-        width:min(100%, 410px);
-        margin-left:0;
       }
 
       .profile-image-row{
