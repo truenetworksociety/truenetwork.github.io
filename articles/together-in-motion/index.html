@@ -12,14 +12,27 @@
     gtag('config', 'G-MQJKY28LGH');
   </script>
   <link rel="icon" href="/assets/logos/icon.png" type="image/x-icon">
-  <meta name="description" content="Join Together in Motion, a community co-creation event for adults 55+ exploring how to make walking easier, safer, and more enjoyable in Burnaby." />
+  <meta name="description" content="Older adults in Burnaby shared ideas for safer, more enjoyable walking at Together in Motion, helping shape Metro Vancouver Walk and Connect." />
   <link rel="stylesheet" href="/assets/css/main.css"/>
   <style>
-    .event-poster{float:right;width:44%;max-width:520px;margin:0 0 24px 28px}
+    .navbar .brand{max-width:100%}
+    .article-header{margin-bottom:28px}
+    .article-header h1{margin:14px 0;font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.15;letter-spacing:-.045em}
+    .article-meta{margin:0;color:var(--muted)}
+    .article-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:36px;align-items:start}
+    .article-card:hover{transform:none}
+    .article-copy{max-width:70ch;font-size:1.08rem;line-height:1.8;overflow-wrap:anywhere}
+    .article-copy p{margin:0 0 1.2em}
+    .article-copy h2{margin:1.6em 0 .6em;font-size:1.4rem;line-height:1.3;letter-spacing:-.02em}
+    .article-copy .article-lead{font-size:1.2rem;font-weight:600;line-height:1.6}
+    .article-copy ul{padding-left:1.3em;margin:0 0 1.2em}
+    .article-copy li{margin-bottom:.45em}
+    .article-copy a{text-decoration:underline;text-underline-offset:.18em}
+    .event-poster{margin:0}
     .event-poster img{width:100%;height:auto;object-fit:contain;border-radius:18px}
-    .event-poster figcaption{margin-top:8px;color:var(--muted);font-size:.9rem;text-align:center}
-    .event-details{list-style:none;padding-left:0}
-    @media (max-width:860px){.event-poster{float:none;width:100%;max-width:600px;margin:0 auto 24px}}
+    .event-poster figcaption{margin-top:10px;color:var(--muted);font-size:.9rem;line-height:1.6}
+    .article-card .mini-tags{grid-column:1/-1;margin-top:0}
+    @media (max-width:860px){.article-card{grid-template-columns:minmax(0,1fr);gap:28px}.event-poster{width:100%;max-width:380px;margin:0 auto}}
   </style>
 </head>
 <body>
@@ -42,67 +55,73 @@
   </header>
 
   <main id="top">
-    <section class="section" id="article">
+    <article class="section" id="article" aria-labelledby="article-title">
       <div class="container">
-        <div class="section-head-single reveal">
-          <div><span class="eyebrow"><span class="dot"></span>Event</span><h2>Together in Motion</h2></div>
-        </div>
-        <div class="card reveal">
+        <header class="article-header reveal">
+          <span class="eyebrow"><span class="dot"></span>Event recap</span>
+          <h1 id="article-title">Together in Motion</h1>
+          <p class="article-meta">Burnaby &middot; Event held <time datetime="2026-10-25">October 25, 2026</time></p>
+        </header>
+        <div class="card article-card reveal">
+          <div class="article-copy">
+            <p class="article-lead">What makes walking easier, safer, and more enjoyable as we age?</p>
+            <p>We wanted older adults themselves to help answer that question.</p>
+            <p>
+              On October 25, 2026, TrueNetwork Community Solutions Society hosted <strong>Together in Motion</strong>
+              in Burnaby, in partnership with the <strong>Dementia Co-Creation Academy</strong> and
+              <a href="https://www.linkedin.com/company/bestmobility/">BEST | Better Environmentally Sound Transportation</a>.
+            </p>
+            <p>It was the first community co-creation event of our <strong>Metro Vancouver Walk and Connect</strong> initiative.</p>
+
+            <h2>Shaped by older adults</h2>
+            <p>
+              The project brings together healthy and active aging, social connection, walking, and dementia risk awareness,
+              with older adults helping shape its direction.
+            </p>
+            <p>
+              We are building the program with older adults through movement, music, food, conversation, and shared activities.
+              During the event, participants connected with one another and shared their experiences of walking and getting
+              around their communities.
+            </p>
+
+            <h2>What we heard</h2>
+            <p>Participants shared their perspectives on:</p>
+            <ul>
+              <li>Places they enjoy walking</li>
+              <li>Barriers that make walking more difficult</li>
+              <li>Accessibility and safety</li>
+              <li>Transportation and mobility</li>
+              <li>Social connection and belonging</li>
+              <li>Ways to make walking more enjoyable and inclusive for older adults</li>
+            </ul>
+
+            <h2>What comes next</h2>
+            <p>
+              This event marked the first step in our co-creation process. What we learned from participants will help shape
+              the next stages of the project, including <strong>two guided walking and social connection experiences in Burnaby</strong>.
+            </p>
+            <p>
+              Along the way, we will also share accessible information about physical activity, social connection, healthy aging,
+              and factors associated with dementia risk.
+            </p>
+
+            <h2>Our supporters</h2>
+            <p>
+              We are grateful to <a href="https://www.linkedin.com/company/entente-education-canada/">Entente Education Canada</a>
+              for supporting this initiative, and <strong>Dania Home Society</strong> for supporting the community space.
+            </p>
+
+            <h2>Stay connected</h2>
+            <p>
+              If you work with older adults in Burnaby, please share the Metro Vancouver Walk and Connect initiative with your networks.
+              To learn more about the next stages, <a href="mailto:info@truenetworksociety.ca">contact us by email</a>.
+            </p>
+          </div>
+
           <figure class="event-poster">
-            <img src="/articles/together-in-motion/together-in-motion.jpg" alt="Together in Motion event poster inviting adults 55 and older to share ideas about walking in Burnaby" width="1186" height="1536" />
-            <figcaption>Together in Motion: Move, Share, Belong</figcaption>
+            <img src="/articles/together-in-motion/together-in-motion.jpg" alt="Original Together in Motion event poster with the theme Move, Share, Belong" width="1186" height="1536" loading="lazy" />
+            <figcaption>Original poster for Together in Motion: Move, Share, Belong, held on October 25, 2026. This event has taken place.</figcaption>
           </figure>
-
-          <h3>What makes walking easier, safer, and more enjoyable as we age?</h3>
-          <p>We want older adults themselves to help answer that question.</p>
-          <p>
-            On <strong>October 25</strong>, TrueNetwork Community Solutions Society will host <strong>Together in Motion</strong>,
-            the first community co-creation event of our <strong>Metro Vancouver Walk and Connect</strong> initiative in
-            <a href="https://www.linkedin.com/company/city-of-burnaby/">City of Burnaby</a>.
-          </p>
-          <p>
-            This project brings together <strong>healthy active aging, social connection, walking, and dementia-risk awareness</strong>
-            in a way that is shaped directly by older adults.
-          </p>
-          <p>
-            Rather than designing a program for older adults, we want to build it with them. Through movement, music, food,
-            conversation, and shared activities, participants will connect with one another and share their experiences of
-            walking and getting around their community.
-          </p>
-          <p>We want to hear about:</p>
-          <ul>
-            <li>places people enjoy walking to</li>
-            <li>barriers that make walking more difficult</li>
-            <li>accessibility and safety</li>
-            <li>transportation and mobility</li>
-            <li>social connection and belonging</li>
-            <li>what could make walking more enjoyable and inclusive for older adults</li>
-          </ul>
-          <p>
-            This is the <strong>first step in the co-creation process</strong>. What we learn from participants will help shape
-            the next stages of the project, including <strong>two guided walking and social connection experiences in Burnaby</strong>.
-          </p>
-          <p>
-            Along the way, we will also share accessible information about physical activity, social connection, healthy aging,
-            and factors associated with dementia-risk awareness.
-          </p>
-
-          <h3>Event details</h3>
-          <ul class="event-details">
-            <li>📅 <strong><time datetime="2026-10-25">Sunday, October 25, 2026</time></strong></li>
-            <li>⏰ <strong><time datetime="10:30">10:30 AM</time>–<time datetime="12:30">12:30 PM</time></strong></li>
-            <li>📍 <strong>Dania Home Auditorium, Burnaby</strong></li>
-            <li><strong>Adults 55+ are welcome. Registration is required.</strong></li>
-            <li>📞 <a href="tel:+16048332732">604-833-2732</a></li>
-            <li>📧 <a href="mailto:info@truenetworksociety.ca">info@truenetworksociety.ca</a></li>
-          </ul>
-
-          <p>
-            We are grateful to <a href="https://www.linkedin.com/company/entente-education-canada/">Entente Education Canada</a>
-            for supporting this initiative, <a href="https://www.linkedin.com/company/bestmobility/">BEST | Better Environmentally Sound Transportation</a>
-            for contributing walking and active transportation expertise, and <strong>Dania Home Society</strong> for supporting the community space.
-          </p>
-          <p>If you work with older adults in Burnaby, please help us share this opportunity with your networks.</p>
 
           <div class="mini-tags">
             <span class="tag">Healthy Aging</span><span class="tag">Walking</span>
@@ -111,7 +130,7 @@
           </div>
         </div>
       </div>
-    </section>
+    </article>
 
     <section class="cta" id="connect">
       <div class="container"><div class="cta-card reveal"><div class="cta-layout">
